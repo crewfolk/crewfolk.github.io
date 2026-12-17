@@ -3,68 +3,192 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Install Crewfolk – free beta for crew who work away</title>
-<meta name="description" content="Crewfolk is a free app for people who travel for work: days abroad for tax, rotations, certificates and kit. Install the beta on iPhone or Android, no code needed.">
-<meta property="og:title" content="Install Crewfolk – free beta for crew who work away">
-<meta property="og:description" content="Days abroad for tax, rotations, certificates and kit in one app. Your data stays on your phone. iPhone + Android, no code needed.">
+<title>Crewfolk – the logbook for crew who work away</title>
+<meta name="description" content="Free app for offshore, wind, rope access and marine crew: count your days abroad for tax, track certificates, kit and rotations. Your records stay on your phone.">
+<meta property="og:title" content="Crewfolk – the logbook for crew who work away">
+<meta property="og:description" content="Days abroad for tax, certificates, kit and rotations in one app. Your records stay on your phone. Free beta for iPhone and Android.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://crewfolk.github.io/">
+<meta property="og:url" content="https://crewfolk.app/">
+<meta property="og:image" content="https://crewfolk.app/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#073F5E">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Semi+Condensed:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-<div class="wrap">
-<div>
-<h1>Install Crewfolk: no code needed</h1>
-<p>The free beta for people who travel for work. Days abroad for tax, rotations, certificates and kit, all on your phone.</p>
-<div class="btns"><a class="btn" href="#iphone">iPhone</a><a class="btn alt" href="#android">Android</a></div>
-<p class="free">Free beta · no ads · no GPS tracking · nothing goes to your employer</p>
-</div>
-<img class="phone" src="phone.svg" alt="A phone showing the Crewfolk home screen">
-</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Crewfolk home"><span class="mark" aria-hidden="true"><i class="o"></i><i class="o"></i><i></i><i class="o"></i><i></i><i></i><i class="o"></i><i class="o"></i><i></i></span>Crewfolk</a>
+    <a class="top-cta" href="#install">Get the free beta</a>
+  </div>
 </header>
-<section class="sec" id="iphone">
-<div class="wrap">
-<h2>iPhone</h2>
-<p class="lead">Crewfolk's beta runs through TestFlight, Apple's own app for testing new apps. It takes about two minutes.</p>
-<ol class="steps">
-<li class="step"><div class="num">1</div><div><h3>Get TestFlight from the App Store</h3><p>Install Apple's free <b>TestFlight</b> app. <b>Don't open it yet.</b></p><a class="go" href="https://apps.apple.com/app/testflight/id899247664">TestFlight in the App Store</a></div></li>
-<li class="step"><div class="num">2</div><div><h3>Open the Crewfolk link in Safari</h3><p>Tap the button below. If you came here from Facebook, first tap <b>•••</b> at the top and choose <b>Open in Safari</b> (or copy the link and paste it into Safari). Facebook's own browser often can't open TestFlight.</p><a class="go" href="https://testflight.apple.com/join/ujJERf7Z">Join the Crewfolk beta</a><div class="link"><code id="tf">https://testflight.apple.com/join/ujJERf7Z</code><button class="copy" data-copy="tf">Copy link</button></div></div></li>
-<li class="step"><div class="num">3</div><div><h3>Tap Accept, then Install</h3><p>TestFlight opens on Crewfolk. Tap <b>Accept</b> and <b>Install</b>. Crewfolk appears on your home screen. Updates come by themselves.</p></div></li>
-</ol>
-<div class="warn"><b>TestFlight asks for a "redeem code"?</b> You don't need one. That box is only for people invited by email. Close TestFlight and do step 2 again: open the link in Safari.</div>
-</div>
+
+<section class="hero">
+  <div class="year" id="year" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Every day away, counted.</h1>
+      <p class="lede">The logbook for offshore, wind, rope access and marine crew. Mark each day with its country, keep your certificates and kit in date, and hand your accountant a clean PDF at tax time.</p>
+      <div class="btns">
+        <a class="btn" href="#iphone"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.2 1-4.1 2.5-1.8 3-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3-2.4 1-1.4 1.3-2.7 1.4-2.8-.1 0-2.7-1-2.7-4.2zM13.9 5.2c.7-.8 1.2-2 1-3.2-1 .1-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.5 2.9-1.3z"/></svg>Install on iPhone</a>
+        <a class="btn ghost" href="#android"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.5l1.8-3.1a.4.4 0 0 0-.7-.4l-1.8 3.1a11 11 0 0 0-9.8 0L5.3 6a.4.4 0 0 0-.7.4l1.8 3.1A10.5 10.5 0 0 0 1 18h22a10.5 10.5 0 0 0-5.4-8.5zM7 15.3a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>Install on Android</a>
+      </div>
+      <ul class="facts">
+        <li>Free beta</li>
+        <li>No ads</li>
+        <li>No GPS tracking</li>
+        <li>Nothing goes to your employer</li>
+      </ul>
+    </div>
+    <div class="hero-phone phone"><img src="img/home.webp" width="620" height="1240" alt="Crewfolk home screen: on rotation offshore, 8 days until home"></div>
+  </div>
 </section>
-<section class="sec" id="android" style="background:var(--soft)">
-<div class="wrap">
-<h2>Android</h2>
-<p class="lead">The Android beta is a direct download (not on Google Play yet). Android asks once to allow it.</p>
-<ol class="steps">
-<li class="step" style="background:var(--bg)"><div class="num">1</div><div><h3>Download the app</h3><p>Tap the button. Google Drive says it <b>can't scan the file for viruses</b> because it's large: tap <b>Download anyway</b>.</p><a class="go" href="https://drive.google.com/file/d/1l8v5eaGbdvjGqCaebdn0TzrOgB1nSjwt/view?usp=sharing">Download Crewfolk for Android</a></div></li>
-<li class="step" style="background:var(--bg)"><div class="num">2</div><div><h3>Open it and allow the install</h3><p>Open the downloaded file. Android asks to <b>allow installs from this source</b> (your browser or Drive): allow it once, then tap <b>Install</b>.</p></div></li>
-<li class="step" style="background:var(--bg)"><div class="num">3</div><div><h3>Open Crewfolk</h3><p>Updates come by themselves when you open the app.</p></div></li>
-</ol>
-</div>
+
+<main>
+<section class="features">
+  <div class="wrap">
+
+    <div class="row">
+      <div class="shot phone"><img src="img/days.webp" width="620" height="1305" alt="Your days screen: 149 work days, 129 offshore, days outside Denmark, and export for your tax return" loading="lazy"></div>
+      <div>
+        <h2>Tax time without the email hunt</h2>
+        <p>Crewfolk counts your days per country as you go: offshore, onshore, travel and home. When the tax office or your accountant asks where you were, export the whole year as a PDF or Excel file in one tap.</p>
+        <div class="periods" role="table" aria-label="Example from a Crewfolk export">
+          <div role="row"><span role="columnheader">Dates</span><span role="columnheader">Where</span><span role="columnheader" class="n">Days</span></div>
+          <div role="row"><span role="cell">02.01 – 13.01</span><span role="cell"><b>Offshore</b>, intl. waters</span><span role="cell" class="n">12</span></div>
+          <div role="row"><span role="cell">14.01</span><span role="cell">Travel DE → DK</span><span role="cell" class="n">1</span></div>
+          <div role="row"><span role="cell">15.01 – 28.01</span><span role="cell">Home, Denmark</span><span role="cell" class="n">14</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row flip">
+      <div class="shot phone"><img src="img/calendar.webp" width="620" height="1285" alt="Calendar with offshore days marked in blue and the country code on each day" loading="lazy"></div>
+      <div>
+        <h2>One tap per day</h2>
+        <p>Pick what the day was and tap it on the calendar. Mark a whole rotation at once, add a note, fix a mistake. It takes seconds at the end of a shift.</p>
+        <ul>
+          <li>Offshore, onshore, in port, travel, training, standby, leave</li>
+          <li>Country on every day, including border days</li>
+          <li>Plan your next rotations and see the countdown home</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="shot phone"><img src="img/kit.webp" width="620" height="1259" alt="Kit register: rescue kit overdue, back-up device and harness inspected, with dates" loading="lazy"></div>
+      <div>
+        <h2>Kit and certificates in date</h2>
+        <p>Log your PPE with inspection dates and get reminded before anything runs out. The same for GWO, BOSIET, medicals and the rest, so a lapsed ticket never keeps you home.</p>
+        <ul>
+          <li>Kit register you can share as a PDF for HSE</li>
+          <li>Rope hours logbook with progress to your next IRATA level</li>
+          <li>Shift hours and timesheets if you need them</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
 </section>
-<section class="join">
-<div class="wrap">
-<div class="card"><h3>Your records stay yours</h3><p>Days, rotations, hours, certificates and kit stay on your phone. No GPS tracking, no ads, nothing goes to your employer.</p></div>
-<div class="card"><h3>Community: still being built</h3><p>Ask the crew, jobs posted by crew, and reviews of training centres and stays are on the way. Your feedback shapes them.</p></div>
-<div class="card"><h3>Stuck or have an idea?</h3><p>Write to crewfolk.app@gmail.com, or send feedback from inside the app (Profile → Beta).</p></div>
-</div>
+
+<section class="private">
+  <div class="wrap">
+    <h2>Your records stay on your phone</h2>
+    <div class="cols">
+      <div><h3>No tracking</h3><p>No GPS, no location history. You decide what goes in, one day at a time.</p></div>
+      <div><h3>No employer access</h3><p>Nothing is sent to your company or agency. The export is yours to share when you choose.</p></div>
+      <div><h3>No ads</h3><p>No ad networks and no selling data. It's built by a crew member, not an ad company.</p></div>
+    </div>
+  </div>
 </section>
-<footer><div class="wrap"><p>Crewfolk beta · made by a crew member for crew</p></div></footer>
+
+<section class="soon">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <h2>The crew side is still being built</h2>
+        <p>Next up is a place for crew to help each other: questions answered by people who do the job, jobs posted by crew, and honest reviews of training centres and stays. Tell us what you'd use, and it shapes what gets built.</p>
+        <div class="tags"><span>Ask the crew</span><span>Jobs from crew</span><span>Training centre reviews</span><span>Places to stay</span></div>
+      </div>
+      <div class="shot phone"><img src="img/training.webp" width="620" height="1282" alt="Preview of the training section with GWO courses and rope hours progress" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <h2>Install the free beta</h2>
+    <p class="sub">It's a test version, so it installs through Apple's TestFlight on iPhone and a direct download on Android. About two minutes, no code needed.</p>
+    <div class="platforms">
+      <div class="platform" id="iphone">
+        <h3>iPhone</h3>
+        <p>Through TestFlight, Apple's own app for beta testing.</p>
+        <ol class="steps">
+          <li><div>Install <b>TestFlight</b> from the App Store. Don't open it yet.<br><a class="go" href="https://apps.apple.com/app/testflight/id899247664">Get TestFlight</a></div></li>
+          <li><div>Open the Crewfolk link <b>in Safari</b>. Came from Facebook? Tap ••• and choose Open in browser first.<br><a class="go" href="https://testflight.apple.com/join/ujJERf7Z">Join the Crewfolk beta</a>
+            <div class="copyline"><code id="tf">https://testflight.apple.com/join/ujJERf7Z</code><button class="copy" type="button" data-copy="tf">Copy link</button></div></div></li>
+          <li><div>Tap <b>Accept</b>, then <b>Install</b>. Updates arrive by themselves.</div></li>
+        </ol>
+        <p class="note"><b>Asked for a redeem code?</b> You don't need one. Close TestFlight and open the link in Safari again.</p>
+      </div>
+      <div class="platform" id="android">
+        <h3>Android</h3>
+        <p>A direct download while the app isn't on Google Play yet.</p>
+        <ol class="steps">
+          <li><div>Download the app. Google Drive can't virus-scan large files, so tap <b>Download anyway</b>.<br><a class="go" href="https://drive.google.com/file/d/1l8v5eaGbdvjGqCaebdn0TzrOgB1nSjwt/view?usp=sharing">Download for Android</a></div></li>
+          <li><div>Open the file. Android asks to <b>allow installs from this source</b> once. Allow it, then tap <b>Install</b>.</div></li>
+          <li><div>If Play Protect warns you, tap <b>More details</b>, then <b>Install anyway</b>. It shows that for any app that isn't on Google Play yet.</div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Is it really free?</summary><p>Yes. The beta is free, with no ads and no in-app purchases. The core logbook will stay free.</p></details>
+    <details><summary>Does it replace my official timesheets?</summary><p>No. It's your personal record, so you have your own proof of where you were. Check with your accountant which rules apply to you, because they differ by country and contract.</p></details>
+    <details><summary>Where is my data stored?</summary><p>On your phone. Only the optional community features need an account, and they don't see your days, kit or certificates.</p></details>
+    <details><summary>I found a bug or have an idea</summary><p>Send it from the app (Profile → Beta) or write to <a href="mailto:crewfolk.app@gmail.com">crewfolk.app@gmail.com</a>. Every message gets read.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h3>Made by a crew member</h3>
+      <p>Crewfolk is built by Vlad, an offshore wind installation supervisor who has been working away since 2013 and got tired of counting days from old emails.</p>
+    </div>
+    <div>
+      <p>Feedback and questions:<br><a href="mailto:crewfolk.app@gmail.com">crewfolk.app@gmail.com</a></p>
+      <small>© 2026 Crewfolk. Beta software, provided as is.</small>
+    </div>
+  </div>
+</footer>
+
 <script>
-for (const b of document.querySelectorAll('.copy')) {
-  b.addEventListener('click', async () => {
-    const t = document.getElementById(b.dataset.copy).textContent;
-    try { await navigator.clipboard.writeText(t); b.textContent = 'Copied ✓'; }
-    catch { b.textContent = 'Press and hold the link to copy'; }
-    setTimeout(() => { b.textContent = 'Copy link'; }, 2500);
+(function(){
+  var y=document.getElementById('year'); if(!y) return;
+  // a rotation pattern: 1 travel, 12 offshore, 1 travel, 14 home
+  var p=[]; p.push('t'); for(var i=0;i<12;i++)p.push('o'); p.push('t'); for(i=0;i<14;i++)p.push('');
+  var n=Math.ceil(window.innerWidth/26)*Math.ceil(900/26), h='';
+  for(i=0;i<n;i++){ var c=p[(i+5)%p.length]; h+= c?'<span class="'+c+'"></span>':'<span></span>'; }
+  y.innerHTML=h;
+})();
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=document.getElementById(b.dataset.copy).textContent;
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';},function(){b.textContent='Press and hold the link to copy';});
+    setTimeout(function(){b.textContent='Copy link';},2500);
   });
-}
+});
 </script>
 </body>
 </html>
