@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Crewfolk – free beta for crew who work away</title>
+<meta name="description" content="Crewfolk is a free app for people who travel for work: days abroad for tax, rotations, certificates and kit. Install the beta on iPhone or Android, no code needed.">
+<meta property="og:title" content="Install Crewfolk – free beta for crew who work away">
+<meta property="og:description" content="Days abroad for tax, rotations, certificates and kit in one app. Your data stays on your phone. iPhone + Android, no code needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://crewfolk.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<div>
+<h1>Install Crewfolk: no code needed</h1>
+<p>The free beta for people who travel for work. Days abroad for tax, rotations, certificates and kit, all on your phone.</p>
+<div class="btns"><a class="btn" href="#iphone">iPhone</a><a class="btn alt" href="#android">Android</a></div>
+<p class="free">Free beta · no ads · no GPS tracking · nothing goes to your employer</p>
+</div>
+<img class="phone" src="phone.svg" alt="A phone showing the Crewfolk home screen">
+</div>
+</header>
+<section class="sec" id="iphone">
+<div class="wrap">
+<h2>iPhone</h2>
+<p class="lead">Crewfolk's beta runs through TestFlight, Apple's own app for testing new apps. It takes about two minutes.</p>
+<ol class="steps">
+<li class="step"><div class="num">1</div><div><h3>Get TestFlight from the App Store</h3><p>Install Apple's free <b>TestFlight</b> app. <b>Don't open it yet.</b></p><a class="go" href="https://apps.apple.com/app/testflight/id899247664">TestFlight in the App Store</a></div></li>
+<li class="step"><div class="num">2</div><div><h3>Open the Crewfolk link in Safari</h3><p>Tap the button below. If you came here from Facebook, first tap <b>•••</b> at the top and choose <b>Open in Safari</b> (or copy the link and paste it into Safari). Facebook's own browser often can't open TestFlight.</p><a class="go" href="https://testflight.apple.com/join/ujJERf7Z">Join the Crewfolk beta</a><div class="link"><code id="tf">https://testflight.apple.com/join/ujJERf7Z</code><button class="copy" data-copy="tf">Copy link</button></div></div></li>
+<li class="step"><div class="num">3</div><div><h3>Tap Accept, then Install</h3><p>TestFlight opens on Crewfolk. Tap <b>Accept</b> and <b>Install</b>. Crewfolk appears on your home screen. Updates come by themselves.</p></div></li>
+</ol>
+<div class="warn"><b>TestFlight asks for a "redeem code"?</b> You don't need one. That box is only for people invited by email. Close TestFlight and do step 2 again: open the link in Safari.</div>
+</div>
+</section>
+<section class="sec" id="android" style="background:var(--soft)">
+<div class="wrap">
+<h2>Android</h2>
+<p class="lead">The Android beta is a direct download (not on Google Play yet). Android asks once to allow it.</p>
+<ol class="steps">
+<li class="step" style="background:var(--bg)"><div class="num">1</div><div><h3>Download the app</h3><p>Tap the button. Google Drive says it <b>can't scan the file for viruses</b> because it's large: tap <b>Download anyway</b>.</p><a class="go" href="https://drive.google.com/file/d/1l8v5eaGbdvjGqCaebdn0TzrOgB1nSjwt/view?usp=sharing">Download Crewfolk for Android</a></div></li>
+<li class="step" style="background:var(--bg)"><div class="num">2</div><div><h3>Open it and allow the install</h3><p>Open the downloaded file. Android asks to <b>allow installs from this source</b> (your browser or Drive): allow it once, then tap <b>Install</b>.</p></div></li>
+<li class="step" style="background:var(--bg)"><div class="num">3</div><div><h3>Open Crewfolk</h3><p>Updates come by themselves when you open the app.</p></div></li>
+</ol>
+</div>
+</section>
+<section class="join">
+<div class="wrap">
+<div class="card"><h3>Your records stay yours</h3><p>Days, rotations, hours, certificates and kit stay on your phone. No GPS tracking, no ads, nothing goes to your employer.</p></div>
+<div class="card"><h3>Community: still being built</h3><p>Ask the crew, jobs posted by crew, and reviews of training centres and stays are on the way. Your feedback shapes them.</p></div>
+<div class="card"><h3>Stuck or have an idea?</h3><p>Write to crewfolk.app@gmail.com, or send feedback from inside the app (Profile → Beta).</p></div>
+</div>
+</section>
+<footer><div class="wrap"><p>Crewfolk beta · made by a crew member for crew</p></div></footer>
+<script>
+for (const b of document.querySelectorAll('.copy')) {
+  b.addEventListener('click', async () => {
+    const t = document.getElementById(b.dataset.copy).textContent;
+    try { await navigator.clipboard.writeText(t); b.textContent = 'Copied ✓'; }
+    catch { b.textContent = 'Press and hold the link to copy'; }
+    setTimeout(() => { b.textContent = 'Copy link'; }, 2500);
+  });
+}
+</script>
+</body>
+</html>
